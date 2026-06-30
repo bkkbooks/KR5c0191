@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0191/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0191/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 正一解戹醮儀
+  date: '2015-08-29 00:54:14.830656'
+  source:
+    repository: kanripo
+    path: KR5c0191
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0191_000-ZTDZ.yaml, hash: 'sha256:e3108d52eb27bcc75751a47fc934be2b225680ce7424bf0a3b85a4e621b2f511'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0191_000-ZTDZ.markers.yaml, hash: 'sha256:302655a6c7e7f8e0cac28a9727149d1e9f8989e2eecd9cdaae7143f15f146497'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0191_SJB_000-180271c
+    span:
+    - body
+    - 0
+    - 2190
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:5926dc69a69e2b18f75cc506e6404c51d3d6f5bd95cec18b842851f658b169a5
